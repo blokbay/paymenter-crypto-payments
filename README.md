@@ -38,6 +38,10 @@
 3. In the admin area open **Extensions > Gateways > New gateway**, give it a name (for example "Crypto"), choose **Blokbay** and fill in the settings below.
 4. After the first save, open the gateway again and press **Save changes** once: Paymenter stores the secret key and the signing secret encrypted from that save on.
 
+## One-click connection (1.1.0)
+
+Open the Blokbay gateway in the admin area and press **Connect with Blokbay**: sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and you come back with the keys and the payment notifications already set up. No wallet yet? Enter a wallet address and an email under **Or start with just a wallet**: Blokbay creates the account for you (never for an email that already has one). A **Status** panel shows whether the keys work, whether a wallet is set, whether payment notifications reach this site and the last payment. Only administrators who may edit gateways can use these buttons; the keys are saved encrypted like the other settings. The manual fields below remain for developers.
+
 ## Configuration
 
 In your Blokbay dashboard, section **Payments from your site**:
